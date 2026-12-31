@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 274304,
-    "path": "\\\\?\\C:\\github\\poiesis\\canberra-early-morning-centre\\dist\\canberra-early-morning-centre.10d",
+    "path": "\\/?/<workspace>/poiesis/canberra-early-morning-centre/dist/canberra-early-morning-centre.10d",
     "sha256": "2f874a2a7e58ceebcdca77581e911cf95a5a34eea581c4c8d0db1e274e79a425"
   },
   "textures": {
