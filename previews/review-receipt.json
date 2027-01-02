@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
-      32.279998779296875,
-      183.75
+      187.40870666503906,
+      32.685874938964844,
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -0.5012500286102295,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 734.7887573242188,
+    "camera_distance": 749.4425659179688,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      16.139999389648438,
+      16.09231185913086,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 734.7887573242188,
+    "requested_camera_distance": 749.4425659179688,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 16272,
-    "vertex_count": 8300,
+    "triangle_count": 64128,
+    "vertex_count": 32228,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 274304,
-    "path": "\\/?/<workspace>/poiesis/canberra-early-morning-centre/dist/canberra-early-morning-centre.10d",
-    "sha256": "2f874a2a7e58ceebcdca77581e911cf95a5a34eea581c4c8d0db1e274e79a425"
+    "bytes": 905600,
+    "path": "\\\\?\\C:\\github\\poiesis\\canberra-early-morning-centre\\dist\\canberra-early-morning-centre.10d",
+    "sha256": "4c8e0ba366ea8d921c136066d3c4d77cdf0c5c28c20ac11ea9fabe126ab333ea"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/canberra-early-morning-centre.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\canberra-early-morning-centre\\dist\\canberra-early-morning-centre.hmc",
+    "hmc_sha256": "c71ea36aad8de1baae9fdcc3e59fc7ac3b5f7c11eb542fe3045bd6977fdcf7ea",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 249898,
-      "camera_distance_applied": 734.7887573242188,
-      "camera_distance_requested": 734.7887573242188,
+      "bytes": 684929,
+      "camera_distance_applied": 749.4425659179688,
+      "camera_distance_requested": 749.4425659179688,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        16.139999389648438,
+        16.09231185913086,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "b28dcc4b3dc6a40d4810ad77fd85b375f99566c81d736135ba79375d7e37485a",
-      "width": 2048
+      "height": 768,
+      "sha256": "3c2906f64f24cf3f46f9f64b4255a57c132f9deab7a38bd84468ae32d7390b98",
+      "width": 768
     },
     {
-      "bytes": 152665,
-      "camera_distance_applied": 734.7887573242188,
-      "camera_distance_requested": 734.7887573242188,
+      "bytes": 674022,
+      "camera_distance_applied": 749.4425659179688,
+      "camera_distance_requested": 749.4425659179688,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        16.139999389648438,
+        16.09231185913086,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "7aa378d484d582e4ec600f80b93d080ca069c433430fc26186ee8a60fa7882bc",
-      "width": 2048
+      "height": 768,
+      "sha256": "bb5b787bb5c51cae976a1aeb52cf6e4ea4d03fa953739b0d6acb808bef16017a",
+      "width": 768
     },
     {
-      "bytes": 167980,
-      "camera_distance_applied": 734.7887573242188,
-      "camera_distance_requested": 734.7887573242188,
+      "bytes": 675006,
+      "camera_distance_applied": 749.4425659179688,
+      "camera_distance_requested": 749.4425659179688,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        16.139999389648438,
+        16.09231185913086,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "326d0d79abcf6ed854858a65c955145b030248a7390963593e48e2c6f2f35a62",
-      "width": 2048
+      "height": 768,
+      "sha256": "6e1d2abbdff61bbc71e0f2350abbb45191394f58febcfe3ea0953733b3ddafe6",
+      "width": 768
     }
   ]
 }
